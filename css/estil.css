@@ -185,3 +185,11 @@ table.rubrica .estrella { color: #c9a227; }
 .logos-capcalera .logo-secundari { height: 66px; }
 @media (max-width: 640px) { .logo-principal { flex: 0 0 42%; } .logo-principal img { width: 100%; height: auto; } .logos-capcalera .logo-secundari { flex: 0 1 50%; min-width: 0; width: 50%; height: auto; } }
 @media print { .logos-capcalera { border: 0; padding: 0 0 .5rem; } }
+
+/* Bànner de logos institucionals (peu de totes les pàgines) */
+.banner-logos { background: #fff; border-top: 1px solid #e6dcef; margin-top: 2.5rem; padding: 1.1rem 1rem; }
+.banner-logos-fila { max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1rem 3.5rem; }
+.banner-logos img { display: block; width: auto; height: 40px; }
+.banner-logos .logo-ibdona, .banner-logos .logo-pacte { height: 48px; }
+@media (max-width: 760px) { .banner-logos-fila { justify-content: center; } .banner-logos img { height: 32px; } .banner-logos .logo-ibdona, .banner-logos .logo-pacte { height: 40px; } }
+@media print { .banner-logos { border: 0; margin-top: 1rem; } }
